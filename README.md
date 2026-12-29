@@ -1,3 +1,4 @@
+<img width="1983" height="793" alt="chibi chibi elowency grr" src="https://github.com/user-attachments/assets/96058d59-9a10-40b2-a0a8-9ed708e63374" />
 # Elowency
 
 **Software Developer, Engineering Graduate, Multidisciplinary Digital Creator**
