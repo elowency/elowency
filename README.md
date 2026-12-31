@@ -1,3 +1,5 @@
+ <img width="1983" height="793" alt="chibi chibi elowency grr" src="https://github.com/user-attachments/assets/96058d59-9a10-40b2-a0a8-9ed708e63374" />
+
 # Elowency
 
 **Multidisciplinary Creator, Music Producer & Developer, Engineering Graduate**
@@ -51,4 +53,4 @@ I enjoy building things, exploring new technologies and bringing ideas to life t
 
 **ELOWENCY · 2027**
 
-*Creating, developing and exploring new possibilities.*<img width="1983" height="793" alt="chibi chibi elowency grr" src="https://github.com/user-attachments/assets/8221b714-adbd-48dd-91de-ba7b02548924" />
+*Creating, developing and exploring new possibilities.*
